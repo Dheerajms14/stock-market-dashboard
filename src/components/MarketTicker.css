@@ -1,0 +1,21 @@
+.market-ticker {
+  position: fixed;
+  top: var(--navbar-h); left: 0; right: 0;
+  height: var(--ticker-h);
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  z-index: 800;
+  display: flex; align-items: center; overflow: hidden;
+}
+.ticker-label { flex-shrink: 0; padding: 0 12px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent-primary); display: flex; align-items: center; gap: 5px; border-right: 1px solid var(--border); height: 100%; }
+.ticker-live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 1.5s infinite; }
+.ticker-track-wrapper { flex: 1; overflow: hidden; height: 100%; display: flex; align-items: center; }
+.ticker-track { overflow: hidden; white-space: nowrap; width: 100%; }
+.ticker-inner { display: inline-flex; animation: marquee 60s linear infinite; }
+.ticker-inner:hover { animation-play-state: paused; }
+.ticker-item { display: inline-flex; align-items: center; gap: 6px; padding: 0 20px; font-size: 0.78rem; border-right: 1px solid var(--border); }
+.ticker-symbol { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--text-secondary); letter-spacing: 0.03em; }
+.ticker-price { color: var(--text-primary); font-weight: 600; }
+.ticker-change { font-size: 0.72rem; font-weight: 700; }
+.ticker-change.up { color: var(--green); }
+.ticker-change.down { color: var(--red); }
